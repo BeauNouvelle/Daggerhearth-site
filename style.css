@@ -1,0 +1,209 @@
+:root {
+  --bg: #f7f7f8;
+  --surface: #ffffff;
+  --text: #16181d;
+  --muted: #5d636e;
+  --line: #e3e5e9;
+  --accent: #30b0c7;
+  --accent-ink: #0b6b7c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1114;
+    --surface: #181b20;
+    --text: #eef0f3;
+    --muted: #a0a6b0;
+    --line: #2a2e35;
+    --accent: #40c8e0;
+    --accent-ink: #7fdcec;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+a { color: var(--accent-ink); }
+
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero */
+
+.hero {
+  text-align: center;
+  padding: 64px 0 40px;
+}
+
+.hero .icon {
+  width: 128px;
+  height: 128px;
+  border-radius: 28px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+.hero h1 {
+  font-size: 44px;
+  line-height: 1.1;
+  margin: 24px 0 8px;
+  letter-spacing: -0.02em;
+}
+
+.hero .tagline {
+  font-size: 20px;
+  color: var(--muted);
+  max-width: 560px;
+  margin: 0 auto 28px;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  justify-content: center;
+  align-items: center;
+}
+
+.badges a { display: block; line-height: 0; }
+
+/* Both badges show at the same visible height. Google's image has padding built in, so it's drawn larger. */
+.badges .app-store { height: 52px; width: auto; }
+.badges .google-play { height: 78px; width: auto; margin: -13px -10px; }
+
+/* Screenshots */
+
+.screens {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 8px 20px 24px;
+  margin: 0 auto;
+  max-width: 1100px;
+}
+
+.screens img {
+  flex: 0 0 auto;
+  width: 220px;
+  height: auto;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  scroll-snap-align: center;
+}
+
+/* Features */
+
+section { padding: 32px 0; }
+
+section h2 {
+  font-size: 28px;
+  margin: 0 0 16px;
+  letter-spacing: -0.01em;
+}
+
+.intro {
+  font-size: 19px;
+  color: var(--muted);
+  max-width: 680px;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.card h3 {
+  margin: 0 0 12px;
+  font-size: 19px;
+}
+
+.card h3 .tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #000;
+  background: var(--accent);
+  border-radius: 999px;
+  padding: 2px 10px;
+  margin-left: 8px;
+  vertical-align: 3px;
+}
+
+.card ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.card li { margin: 6px 0; }
+
+/* Footer */
+
+footer {
+  border-top: 1px solid var(--line);
+  margin-top: 40px;
+  padding: 32px 0 48px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-bottom: 16px;
+}
+
+footer p { margin: 8px 0; }
+
+/* Privacy policy */
+
+.policy {
+  max-width: 720px;
+  padding-top: 48px;
+}
+
+.policy .back {
+  display: inline-block;
+  margin-bottom: 24px;
+  text-decoration: none;
+}
+
+.policy h1 {
+  font-size: 36px;
+  line-height: 1.15;
+  margin: 0 0 4px;
+}
+
+.policy .updated { color: var(--muted); margin: 0 0 32px; }
+
+.policy h2 {
+  font-size: 22px;
+  margin: 36px 0 8px;
+}
+
+@media (max-width: 520px) {
+  .hero { padding-top: 40px; }
+  .hero h1 { font-size: 36px; }
+  .screens img { width: 180px; }
+}
