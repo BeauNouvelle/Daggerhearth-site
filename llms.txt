@@ -1,0 +1,22 @@
+# Daggerhearth
+
+> Daggerhearth is a character sheet companion app for the Daggerheart tabletop roleplaying game, on iPhone, iPad and Android. It guides players through character creation and levelling up, works out every stat from what the character has equipped, and is free with no ads, with an optional subscription for homebrew creation and PDF export.
+
+- Platforms: iPhone and iPad (App Store), Android (Google Play)
+- Price: free, no ads; optional supporter subscription
+- Content: all 13 classes and their subclasses (Assassin, Bard, Brawler, Druid, Guardian, Ranger, Rogue, Seraph, Sorcerer, Warlock, Warrior, Witch, Wizard), ancestries including mixed ancestry, communities, domain cards, and the Hope and Fear expansion including transformations
+- Guided level up from 1 to 10 with every advancement option and multiclassing
+- Live stat calculation, with a breakdown of where each number comes from
+- Screen reader support: VoiceOver (iOS) and TalkBack (Android)
+- Sync through the player's own iCloud or Google Drive; no accounts, ads or tracking
+- Made by Beau Nouvelle, an independent developer in Melbourne, Australia
+
+## Pages
+
+- [Why Daggerhearth](https://daggerhearth.app/why/): everything the app does, with common questions
+- [Privacy policy](https://daggerhearth.app/privacy/)
+
+## Download
+
+- [App Store](https://apps.apple.com/app/daggerhearth/id6754164160)
+- [Google Play](https://play.google.com/store/apps/details?id=com.beaunouvelle.daggerheart)

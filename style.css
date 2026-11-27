@@ -68,7 +68,7 @@ a { color: var(--accent-ink); }
   margin: 0 auto 28px;
 }
 
-.badges {
+.get {
   display: flex;
   flex-wrap: wrap;
   gap: 12px 16px;
@@ -76,11 +76,17 @@ a { color: var(--accent-ink); }
   align-items: center;
 }
 
-.badges a { display: block; line-height: 0; }
+.get a { display: block; line-height: 0; }
+
+.get-text {
+  margin: 16px 0 0;
+  font-size: 15px;
+  color: var(--muted);
+}
 
 /* Both badges show at the same visible height. Google's image has padding built in, so it's drawn larger. */
-.badges .app-store { height: 52px; width: auto; }
-.badges .google-play { height: 78px; width: auto; margin: -13px -10px; }
+.get .get-ios { height: 52px; width: auto; }
+.get .get-android { height: 78px; width: auto; margin: -13px -10px; }
 
 /* Screenshots */
 
