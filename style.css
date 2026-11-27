@@ -43,7 +43,8 @@ a { color: var(--accent-ink); }
 
 .hero {
   text-align: center;
-  padding: 64px 0 40px;
+  padding-top: 64px;
+  padding-bottom: 40px;
 }
 
 .hero .icon {
@@ -204,6 +205,7 @@ footer p { margin: 8px 0; }
 
 @media (max-width: 520px) {
   .hero { padding-top: 40px; }
+  .hero .tagline { font-size: 18px; }
   .hero h1 { font-size: 36px; }
   .screens img { width: 180px; }
 }
