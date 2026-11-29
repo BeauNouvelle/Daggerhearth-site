@@ -39,6 +39,55 @@ a { color: var(--accent-ink); }
   padding: 0 20px;
 }
 
+/* Android-only bar pointing to Google Play */
+
+.notice {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.notice[hidden] { display: none; }
+
+.notice img { border-radius: 9px; flex: 0 0 auto; }
+
+.notice-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+  min-width: 0;
+}
+
+.notice-text span { font-size: 13px; color: var(--muted); }
+
+.notice-get {
+  flex: 0 0 auto;
+  background: var(--accent);
+  color: #000;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 6px 18px;
+}
+
+.notice-close {
+  flex: 0 0 auto;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 22px;
+  line-height: 1;
+  padding: 4px 2px;
+  cursor: pointer;
+}
+
 /* Hero */
 
 .hero {

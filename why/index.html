@@ -6,6 +6,7 @@
   <title>Why Daggerhearth: a complete Daggerheart character sheet app for iPhone, iPad and Android</title>
   <meta name="description" content="What Daggerhearth does for Daggerheart players: guided character creation and level up for every class, live stat calculation, Hope and Fear expansion support, screen reader support, sync, PDF export, and no ads or tracking.">
   <link rel="canonical" href="https://daggerhearth.app/why/">
+  <meta name="apple-itunes-app" content="app-id=6754164160">
   <link rel="icon" href="../assets/icon.png">
   <link rel="stylesheet" href="../style.css">
   <script type="application/ld+json">
@@ -48,6 +49,31 @@
   </script>
 </head>
 <body>
+
+<!-- Android has no built-in app banner like Safari's, so this one shows on Android only.
+     Neutral names, since content blockers hide anything called an app banner. -->
+<div class="notice" id="notice" hidden>
+  <button class="notice-close" type="button" aria-label="Close">×</button>
+  <img src="../assets/icon.png" alt="" width="40" height="40">
+  <div class="notice-text">
+    <strong>Daggerhearth</strong>
+    <span>Free on Google Play</span>
+  </div>
+  <a class="notice-get" href="../android/">Get</a>
+</div>
+<script>
+  (function () {
+    var notice = document.getElementById("notice");
+    var dismissed = false;
+    try { dismissed = localStorage.getItem("noticeClosed") === "1"; } catch (e) {}
+    if (!/Android/i.test(navigator.userAgent) || dismissed) return;
+    notice.hidden = false;
+    notice.querySelector(".notice-close").addEventListener("click", function () {
+      notice.hidden = true;
+      try { localStorage.setItem("noticeClosed", "1"); } catch (e) {}
+    });
+  })();
+</script>
 
 <main class="wrap policy">
   <a class="back" href="../">← Daggerhearth</a>
@@ -94,7 +120,7 @@
   <p>Daggerhearth is made by one person, Beau Nouvelle, in Melbourne, Australia, and is shaped by the players on its <a href="https://discord.gg/5WzMjpyYGK">Discord</a>, where you can request features and report bugs.</p>
 
   <h2>Get it</h2>
-  <p><a href="https://apps.apple.com/app/daggerhearth/id6754164160">Daggerhearth on the App Store</a> (iPhone and iPad) · <a href="https://play.google.com/store/apps/details?id=com.beaunouvelle.daggerheart">Daggerhearth on Google Play</a> (Android)</p>
+  <p><a href="../ios/">Daggerhearth on the App Store</a> (iPhone and iPad) · <a href="../android/">Daggerhearth on Google Play</a> (Android)</p>
 
   <h2>Questions</h2>
   <p><strong>Is there a character sheet app for Daggerheart?</strong><br>Yes. Daggerhearth is a free character sheet app for Daggerheart on iPhone, iPad and Android. It guides you through character creation and levelling up, and works out your stats from what you have equipped.</p>
